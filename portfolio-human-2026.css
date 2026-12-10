@@ -33,3 +33,23 @@
 .contact .eyebrow{letter-spacing:0;text-transform:none}
 .footer{font-size:12px}
 @media(max-width:690px){.hero-title{line-height:1.04!important}.story-process-mini .process-card{min-height:120px}.hero-glass strong{font-size:13px}}
+
+/* Pesta Gambar — personal film-programming project, not an illustrated template card. */
+.pesta-feature{padding-top:100px;padding-bottom:110px;border-top:1px solid #dce8f2}
+.pesta-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+.pesta-number{font:500 11px var(--font);color:#7596ad;letter-spacing:.05em}
+.pesta-layout{display:grid;grid-template-columns:minmax(250px,.85fr) minmax(0,1.15fr);gap:clamp(30px,5.5vw,90px);align-items:center}
+.pesta-poster{min-height:440px;background:#172a3a;color:#eaf4fc;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3.5vw,48px);border-radius:3px;position:relative;overflow:hidden}
+.pesta-poster:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;border:1px solid rgba(204,235,250,.16);top:27%;right:-42%;box-shadow:0 0 0 55px rgba(215,238,253,.025),0 0 0 115px rgba(215,238,253,.018);pointer-events:none}
+.pesta-poster-top{position:relative;font:500 clamp(57px,7vw,108px)/.84 var(--font);letter-spacing:-.105em}
+.pesta-poster-top span{color:#b9e4ff}
+.pesta-poster-bottom{position:relative;display:flex;gap:20px;justify-content:space-between;align-items:end;font:500 11px/1.6 var(--font);letter-spacing:.06em}
+.pesta-poster-bottom span:last-child{text-align:right}
+.pesta-position{font:600 12px var(--font);color:#5388a7;margin:0 0 22px}
+.pesta-info h2{font:500 clamp(36px,4.4vw,65px)/1.06 var(--font);letter-spacing:-.065em;margin:0 0 26px;color:#213c55}
+.pesta-info>p:not(.pesta-position){font-size:15px;line-height:1.85;max-width:600px;color:#405971;margin:0 0 16px}
+.pesta-info .pesta-sub{color:#728497!important;font-size:13px!important}
+.pesta-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.pesta-links a{display:inline-flex;align-items:center;padding:12px 18px;border-radius:99px;border:1px solid #a5cee8;background:#e2f3ff;color:#1f5374;font:600 12px var(--font)}
+.pesta-links a:hover{background:#cce9fb}
+@media(max-width:750px){.pesta-feature{padding-top:65px;padding-bottom:75px}.pesta-layout{grid-template-columns:1fr}.pesta-poster{min-height:320px}.pesta-heading{align-items:start}.pesta-poster-top{font-size:clamp(67px,16vw,100px)}}

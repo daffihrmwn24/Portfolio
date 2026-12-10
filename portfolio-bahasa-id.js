@@ -89,7 +89,7 @@ set('.show-more .outline-btn','Diskusikan kolaborasi ↗');
 set('#experience #more-roles+button','Lihat pengalaman lainnya +');
 const expRows=document.querySelectorAll('#experience .exp-row');
 const roles=['Asosiasi Kreatif','Pemimpin Konten Visual','Produksi Media','Pendiri / Sutradara / Penulis Skenario','Asisten Dosen','Pengelola Media Sosial','Direktur Media Sosial'];
-expRows.forEach((r,i)=>{const p=r.querySelector('p');if(p&&roles[i])p.textContent=roles[i];const t=r.querySelector('time');if(t)t.textContent=t.textContent.replace('Present','Sekarang').replace('Feb','Feb').replace('Apr','Apr').replace('Nov','Nov').replace('Aug','Agu').replace('Dec','Des').replace('Jan','Jan').replace('Mar','Mar')});
+expRows.forEach((r,i)=>{if(r.dataset.pesta==='true')return;const p=r.querySelector('p');if(p&&roles[i])p.textContent=roles[i];const t=r.querySelector('time');if(t)t.textContent=t.textContent.replace('Present','Sekarang').replace('Feb','Feb').replace('Apr','Apr').replace('Nov','Nov').replace('Aug','Agu').replace('Dec','Des').replace('Jan','Jan').replace('Mar','Mar')});
 const moreBtn=document.querySelector('#experience button[aria-controls="more-roles"]');if(moreBtn){moreBtn.textContent='Lihat riwayat lainnya +';moreBtn.addEventListener('click',()=>{moreBtn.textContent=moreBtn.getAttribute('aria-expanded')==='true'?'Tampilkan lebih sedikit −':'Lihat riwayat lainnya +'})}
 all('#education .edu-block p',p=>{p.textContent=p.textContent.replace('Master of Arts — Cultural Studies / Critical Theory and Analysis','Magister — Kajian Budaya / Teori Kritis dan Analisis').replace('Bachelor of Arts — Film & Television','Sarjana — Film dan Televisi')});
 all('#research .research-card',card=>{const p=card.querySelector('p');if(p){const map={
